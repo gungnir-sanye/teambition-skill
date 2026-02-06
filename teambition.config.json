@@ -1,0 +1,11 @@
+{
+  "appId": "",
+  "appSecret": "",
+  "redirectUri": "",
+  "state": "",
+  "tenantId": "",
+  "tenantType": "organization",
+  "operatorId": "",
+  "baseUrl": "https://open.teambition.com",
+  "timeout": 20
+}
